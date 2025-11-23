@@ -1,0 +1,192 @@
+[
+  {
+    "nome": "Tapu Lele - #0786",
+    "regiao": "Alola",
+    "nome_alemao": "Kapu-Fala",
+    "tipo": "Psíquico/Fada",
+    "descricao": "É o guardião da ilha de Akala em Alola. Espalha um pó colorido que cura feridas. No meio de suas brincadeiras, acaba causando feridas.",
+    "fraqueza": "Fantasma, Aço, Venenoso",
+    "imagem": "https://archives.bulbagarden.net/media/upload/thumb/9/95/0786Tapu_Lele.png/1200px-0786Tapu_Lele.png?20240116161209",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Tapu_Lele_%28Pok%C3%A9mon%29"
+  },
+  {
+    "nome": "Tapu Koko - #0785",
+    "regiao": "Alola",
+    "nome_alemao": "Kapu-Riki",
+    "tipo": "Elétrico/Fada",
+    "descricao": "É o guardião da ilha de Melemele em Alola. Não é muito amigável, pode atacar pessoas e outros pokémons. Pode armazenar energia elétrica e conjurar trovões e raios.",
+    "fraqueza": "Venenoso, Terrestre",
+    "imagem": "https://archives.bulbagarden.net/media/upload/thumb/b/bc/0785Tapu_Koko.png/500px-0785Tapu_Koko.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Tapu_Koko_(Pok%C3%A9mon)"
+  },
+  {
+    "nome": "Bulbassauro - #0001",
+    "regiao": "Kanto",
+    "nome_alemao": "Bisasam",
+    "tipo": "Planta/Venenoso",
+    "descricao": "Este pokémon carrega desde o nascimento um bulbo em suas costas. Com o passar do tempo, o bulbo se desenvolve e floresce.",
+    "fraqueza": "Fogo, Psíquico, Voador, Gelo",
+    "imagem": "https://archives.bulbagarden.net/media/upload/f/fb/0001Bulbasaur.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Bulbasaur_(Pok%C3%A9mon)"
+  },
+  {
+    "nome": "Sandshrew - #0027",
+    "regiao": "Kanto",
+    "nome_alemao": "Sandan",
+    "tipo": "Terrestre",
+    "descricao": "Mora nos buracos profundos que ele mesmo escava. Quando está em perigo, ele se enrola para se proteger.",
+    "fraqueza": "Água, Planta, Gelo",
+    "imagem": "https://archives.bulbagarden.net/media/upload/thumb/e/e9/0027Sandshrew.png/500px-0027Sandshrew.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Sandshrew_(Pok%C3%A9mon)"
+  },
+  {
+    "nome": "Sandshrew - #0027",
+    "regiao": "Alola",
+    "nome_alemao": "Sandan",
+    "tipo": "Gelo/Aço",
+    "descricao": "Mora em montanhas nevadas e seu casco é tão duro que ele não consegue se enrolar.",
+    "fraqueza": "Fogo, Lutador, Terrestre",
+    "imagem": "https://archives.bulbagarden.net/media/upload/thumb/f/f4/0027Sandshrew-Alola.png/220px-0027Sandshrew-Alola.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Sandshrew_(Pok%C3%A9mon)"
+  },
+  {
+    "nome": "Pelipper - #0279",
+    "regiao": "Hoenn",
+    "nome_alemao": "Pelipper",
+    "tipo": "Água/Voador",
+    "descricao": "Pode transporta ovos ou pequenos pokémons dentro do seu papo.",
+    "fraqueza": "Elétrico, Pedra",
+    "imagem": "https://archives.bulbagarden.net/media/upload/a/af/0279Pelipper.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Pelipper_(Pok%C3%A9mon)"
+  },
+  {
+    "nome": "Arcanine - #0059",
+    "regiao": "Kanto",
+    "nome_alemao": "Arkani",
+    "tipo": "Fogo",
+    "descricao": "Arcanine é conhecido por sua velocidade incrível e sua majestosa juba de fogo. Sua beleza e força levaram as pessoas a considerá-lo um Pokémon lendário por muito tempo. Ele corre como se estivesse voando, e seu latido imponente reflete sua bravura.",
+    "fraqueza": "Água, Solo, Pedra",
+    "imagem": "https://archives.bulbagarden.net/media/upload/thumb/4/42/0059Arcanine.png/1200px-0059Arcanine.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Arcanine_(Pok%C3%A9mon)"
+  },
+  {
+    "nome": "Lugia - #0249",
+    "regiao": "Johto",
+    "nome_alemao": "Lugia",
+    "tipo": "Psíquico/Voador",
+    "descricao": "Lugia é o guardião dos mares, capaz de acalmar tempestades com um bater de asas. Ele vive nas profundezas do oceano para evitar danos ao mundo da superfície. Diz-se que seu poder pode causar tempestades de 40 dias.",
+    "fraqueza": "Elétrico, Gelo, Fantasma, Sombrio, Pedra",
+    "imagem": "https://archives.bulbagarden.net/media/upload/e/e2/0249Lugia.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Lugia_(Pok%C3%A9mon)"
+  },
+  {
+    "nome": "Rayquaza - #0384",
+    "regiao": "Hoenn",
+    "nome_alemao": "Rayquaza",
+    "tipo": "Dragão/Voador",
+    "descricao": "Rayquaza vive na camada de ozônio da Terra, fora do alcance de qualquer ser humano. Ele desce à superfície apenas quando Groudon e Kyogre se enfrentam, agindo como pacificador. É um dos Pokémons lendários mais poderosos de Hoenn.",
+    "fraqueza": "Gelo, Fada, Pedra, Dragão",
+    "imagem": "https://archives.bulbagarden.net/media/upload/8/80/0384Rayquaza.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Rayquaza_(Pok%C3%A9mon)"
+  },
+  {
+    "nome": "Lucario - #0448",
+    "regiao": "Sinnoh",
+    "nome_alemao": "Lucario",
+    "tipo": "Lutador/Aço",
+    "descricao": "Lucario pode sentir as auras de todas as coisas e entender os pensamentos e sentimentos humanos. Ele usa essa energia da aura para lutar, criando esferas de energia chamadas Aura Sphere. Ele é extremamente leal ao seu Treinador.",
+    "fraqueza": "Fogo, Lutador, Solo",
+    "imagem": "https://archives.bulbagarden.net/media/upload/4/42/0448Lucario.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Lucario_(Pok%C3%A9mon)"
+  },
+  {
+    "nome": "Zoroark - #0571",
+    "regiao": "Unova",
+    "nome_alemao": "Zoroark",
+    "tipo": "Sombrio",
+    "descricao": "Zoroark é um mestre da ilusão, capaz de criar miragens convincentes para enganar seus adversários e proteger seu bando. Diz-se que ele é capaz de criar ilusões de cidades e florestas inteiras. Seu truque é tão realista que ele pode até se passar por um ser humano.",
+    "fraqueza": "Lutador, Inseto, Fada",
+    "imagem": "https://archives.bulbagarden.net/media/upload/5/52/0571Zoroark.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Zoroark_(Pok%C3%A9mon)"
+  },
+  {
+    "nome": "Greninja - #0658",
+    "regiao": "Kalos",
+    "nome_alemao": "Quajutsu",
+    "tipo": "Água/Sombrio",
+    "descricao": "Greninja é um Pokémon sapo ninja que ataca seus oponentes com velocidade e graça. Ele envolve objetos com bolhas de água condensada, usando-os como estrelas ninja altamente destrutivas. Sua forma Ash-Greninja é lendária no anime.",
+    "fraqueza": "Elétrico, Grama, Fada, Lutador, Inseto",
+    "imagem": "https://archives.bulbagarden.net/media/upload/d/d9/0658Greninja.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Greninja_(Pok%C3%A9mon)"
+  },
+  {
+    "nome": "Lycanroc (Forma Diurna) - #0745",
+    "regiao": "Alola",
+    "nome_alemao": "Wolwerock",
+    "tipo": "Pedra",
+    "descricao": "A Forma Diurna de Lycanroc é conhecida por sua natureza calma e leal. Ele é extremamente rápido e prefere atacar em um único movimento letal. Seu pelo e suas rochas são duros como ferro.",
+    "fraqueza": "Água, Grama, Lutador, Solo, Aço",
+    "imagem": "https://archives.bulbagarden.net/media/upload/thumb/b/b8/0745Lycanroc.png/500px-0745Lycanroc.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Lycanroc_(Pok%C3%A9mon)"
+  },
+  {
+    "nome": "Dragapult - #0887",
+    "regiao": "Galar",
+    "nome_alemao": "Dragoran",
+    "tipo": "Dragão/Fantasma",
+    "descricao": "Dragapult carrega pequenos Dreepy em seus chifres, que ele lança como mísseis sônicos na batalha. Ele é um caça furtivo que voa mais rápido que o som. Quando não está lutando, ele cuida dos Dreepy com grande afeto.",
+    "fraqueza": "Gelo, Dragão, Fada, Fantasma, Sombrio",
+    "imagem": "https://archives.bulbagarden.net/media/upload/e/e8/0887Dragapult.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Dragapult_(Pok%C3%A9mon)"
+  },
+  {
+    "nome": "Fuecoco - #0909",
+    "regiao": "Paldea",
+    "nome_alemao": "Krokel",
+    "tipo": "Fogo",
+    "descricao": "Fuecoco é um dos Pokémons iniciais de Paldea, conhecido por sua personalidade descontraída. O calor é absorvido por suas escamas retangulares, que liberam fogo através de sua cabeça. Ele adora comer e é geralmente lento, exceto quando está perseguindo comida.",
+    "fraqueza": "Água, Solo, Pedra",
+    "imagem": "https://archives.bulbagarden.net/media/upload/thumb/e/e4/0909Fuecoco.png/1920px-0909Fuecoco.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Fuecoco_(Pok%C3%A9mon)"
+  },
+  {
+    "nome": "Eevee - #0133",
+    "regiao": "Kanto",
+    "nome_alemao": "Evoli",
+    "tipo": "Normal",
+    "descricao": "Eevee é notável por sua instabilidade genética, permitindo-lhe evoluir para várias formas diferentes. Esta capacidade o torna fascinante para os cientistas. Ele é um Pokémon muito raro e adaptável, com uma aparência adorável e peluda.",
+    "fraqueza": "Lutador",
+    "imagem": "https://archives.bulbagarden.net/media/upload/4/4c/0133Eevee.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Eevee_(Pok%C3%A9mon)"
+  },
+    {
+    "nome": "Scizor - #0212",
+    "regiao": "Johto",
+    "nome_alemao": "Scherox",
+    "tipo": "Inseto/Aço",
+    "descricao": "Scizor evolui quando um Scyther é trocado segurando um Metal Coat. Suas garras, com marcas oculares, são usadas para intimidar oponentes, parecendo ter três cabeças. Ele possui uma defesa excepcional, mas sua única grande fraqueza é o tipo Fogo.",
+    "fraqueza": "Fogo",
+    "imagem": "https://archives.bulbagarden.net/media/upload/3/39/0212Scizor.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Scizor_(Pok%C3%A9mon)"
+  },
+  {
+    "nome": "Scolipede - #0545",
+    "regiao": "Unova",
+    "nome_alemao": "Cerapendra",
+    "tipo": "Inseto/Venenoso",
+    "descricao": "Scolipede é conhecido por sua velocidade incrível e natureza agressiva. Este Pokémon centopeia gigante persegue suas presas sem piedade pela floresta. Ele ataca envolvendo o corpo do oponente e injetando veneno potente através de suas pontas afiadas.",
+    "fraqueza": "Fogo, Voador, Psíquico, Pedra",
+    "imagem": "https://archives.bulbagarden.net/media/upload/b/b6/0545Scolipede.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Scolipede_(Pok%C3%A9mon)"
+  },
+  {
+    "nome": "Scorbunny - #0813",
+    "regiao": "Galar",
+    "nome_alemao": "Hopplo",
+    "tipo": "Fogo",
+    "descricao": "Scorbunny é um dos Pokémon iniciais da região de Galar, conhecido por sua alta energia. Ele usa suas pernas fortes para correr e saltar, esquentando as almofadas de seus pés. Quando está no auge de sua forma física, pode incendiar objetos com um chute.",
+    "fraqueza": "Água, Terra, Rocha",
+    "imagem": "https://archives.bulbagarden.net/media/upload/thumb/1/10/0813Scorbunny.png/500px-0813Scorbunny.png",
+    "link": "https://bulbapedia.bulbagarden.net/wiki/Scorbunny_(Pok%C3%A9mon)"
+  }
+]
